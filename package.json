@@ -1,0 +1,25 @@
+{
+  "name": "sshpass-node-cli",
+  "version": "1.0.0",
+  "description": "A Node.js implementation of sshpass with multiple prompt support",
+  "main": "index.js",
+  "bin": {
+    "sshpass-node": "./index.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "sshpass",
+    "ssh",
+    "password",
+    "automation",
+    "cli"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "commander": "^14.0.2",
+    "node-pty": "^1.0.0"
+  }
+}

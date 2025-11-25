@@ -1,0 +1,8 @@
+node_modules
+.DS_Store
+mock_ssh.js
+mock_loop.js
+walkthrough.md
+task.md
+implementation_plan.md
+build/
